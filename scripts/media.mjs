@@ -53,7 +53,8 @@ async function upload(path, key) {
   console.log(`  uploaded ${key}`)
 }
 
-const ffmpeg = (...a) => execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", ...a], { stdio: "inherit" })
+// -map_metadata -1 drops phone metadata (model, capture time, GPS) from every output.
+const ffmpeg = (...a) => execFileSync("ffmpeg", ["-hide_banner", "-loglevel", "error", "-y", ...a.slice(0, -1), "-map_metadata", "-1", a[a.length - 1]], { stdio: "inherit" })
 
 if ([".mov", ".mp4", ".m4v", ".webm", ".mkv"].includes(ext)) {
   const out = join(".media", slug)
