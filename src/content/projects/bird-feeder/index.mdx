@@ -20,6 +20,9 @@ media:
 
 import Architecture from "../../../components/diagrams/BirdIdArchitecture.astro"
 
+import sparrowsPoster from "./sparrows-poster.jpg"
+import squirrelPoster from "./squirrel-poster.jpg"
+
 {/* DRAFT from the build notes, the repo, and the models' own training metrics. Edit freely. */}
 
 ## What it does
@@ -55,7 +58,12 @@ Both models are YOLOv8n trained for 50 epochs at 640 px. These are each model's 
 | mAP50 | 0.65 | 0.67 |
 | mAP50-95 | 0.43 | 0.45 |
 
-Validation scores only tell part of the story, though. The live tests below told me more.
+Validation scores only tell part of the story, though. The live tests told me more.
+
+<div class="my-12 grid grid-cols-2 gap-4">
+  <Video src="r2:bird-feeder/sparrows" poster={sparrowsPoster} loop class="m-0" caption="Sparrows at the feeder, detected live on the laptop." />
+  <Video src="r2:bird-feeder/squirrel" poster={squirrelPoster} loop class="m-0" caption="A squirrel on the railing, tagged at 0.81–0.88 confidence." />
+</div>
 
 ## What broke
 
