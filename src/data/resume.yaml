@@ -26,11 +26,12 @@ experience:
     end: 2026-08
     summary: Marketing Operations, building data pipelines and agentic AI systems.
     bullets:
-      - Built a signal-scoring engine that ranks clients by cross-sell urgency across 14+ signals from Salesforce, Lex Machina and ClinicalTrials.gov. A Writer agent turns plain-language requests into a JSON-schema config for the Python pipeline, and each run surfaces $5M+ in cross-sell opportunities.
-      - "Built a contract-intelligence pipeline from the iManage document system into Databricks: OAuth-authenticated ingestion, deterministic extraction of key contract terms, and LLM-written briefings from Databricks-hosted models."
-      - Cut latency by 50% on two automations by parallelizing API calls behind structured request and response schemas.
-      - Designed a normalized data model over 44 tables of PitchBook data, and built a referentially intact 1,000-company test dataset in Spark SQL.
-      - Built an event-driven email agent that returns case intelligence to attorneys in under 5 minutes.
+      - Built a RAG pipeline on Databricks that pulls contracts from the iManage document system, checks access against the firm's compliance walls, and uses hosted foundation models to turn unstructured PDFs into query-ready contract briefings.
+      - Turned user pain points into 9 AI automations by connecting 5 service APIs through LLM-driven orchestration.
+      - Built an LLM email agent that uses multi-source RAG to write client-specific legal case summaries in about 2 minutes, with strict rules that block unauthorized access.
+      - Cut the run time of existing automations by more than 50% by parallelizing API calls behind reusable schema references.
+      - Built a Python ETL pipeline that scores clients from 3 data sources and surfaces $5M+ in cross-sell opportunities per run.
+      - Worked with senior engineers to ship Python automations through Azure CI/CD with auditable deployments.
 
   - company: Northeastern CAMD
     role: Website Designer (part-time)
@@ -48,20 +49,23 @@ experience:
     role: Software Engineer Co-op
     start: 2026-01
     end: 2026-06
-    summary: Frontend platform team for the US and UK e-commerce site (52K+ daily users), in a 134-project Nx monorepo.
+    summary: Frontend platform team for the e-commerce site (52K daily visits), built with React, TypeScript, Vite, Tailwind, TanStack and AWS in a 134-project monorepo.
     bullets:
-      - "Led the Gatsby to React Router migration with a move from Webpack to Vite: CI/CD builds 30% faster, 81 GraphQL queries and 40 dependencies removed."
-      - "Led a shared React component library with designers and a co-developer: a versioned, strict-TypeScript package (5 components, 241 icons) adopted across 4 teams. Switching icons to direct imports cut the button's icon payload by about 99%."
-      - Maintained 20 GitHub Actions workflows (11 parallel jobs per PR) and expanded E2E coverage to 68 Playwright tests across 14 device and market combinations, protecting 14 checkout flows.
-      - Won the company-wide AI hackathon with SimpliSync, a Zoom-to-Jira agent.
+      - Completed the migration from Gatsby to React Router, cutting CI/CD build times by 30%.
+      - Expanded end-to-end coverage to 68 Playwright tests across 14 browser combinations.
+      - Kept 20 CI/CD workflows with 11 parallel jobs per pull request running for the whole monorepo.
+      - Maintained AWS infrastructure with Terraform across 4 repos and decommissioned a production Kubernetes microservice.
+      - Led a design system with designers in Figma, building 3 components and 240+ icons.
+      - Won the company-wide AI hackathon with SimpliSync, an agent that turns Zoom transcripts into Jira updates using Ollama and the Jira Cloud API.
 
   - company: Scalable Design Participation Lab
     role: Research Assistant
     start: 2025-02
     end: null
     bullets:
-      - Designing and building full-stack user management and auth with Firebase Identity and Access Management.
-      - Built 15+ reusable Vue/TypeScript components and composables in Nuxt.
+      - Contributing to an HCI research system in which LLMs generate multi-user web apps as JSON specs rather than code.
+      - Leading full-stack user management and auth with Firebase Identity and Access Management.
+      - Building a mobile-first interactive research map with 15+ reusable Vue/TypeScript components and composables in Nuxt.
 
   - company: Northeastern ITS
     role: Salesforce Developer Co-op
@@ -69,7 +73,7 @@ experience:
     end: 2025-06
     summary: Salesforce development for apps serving 47,000+ students.
     bullets:
-      - Rebuilt student-facing request apps, including the leave-of-absence form, as Lightning Web Components.
+      - Owned full-stack features in Lightning Web Components and Apex, building apps faculty use to manage appointments and process student requests.
       - Built a dependency analysis across objects, classes and fields that cleared 300+ items of technical debt, including fields used on 1M+ records.
       - Migrated 20+ legacy Salesforce Classic customizations (workflows, Process Builders, JavaScript buttons) to Lightning flows and components.
       - Earned the Salesforce AI Associate certification and Trailhead Ranger rank (100 badges).
